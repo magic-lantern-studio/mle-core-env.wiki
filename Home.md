@@ -2,7 +2,7 @@ Welcome to the mle-core-env wiki!
 
 This wiki provides user and developer documentation for the Magic Lantern development platform environment. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
 
-## Table of Contents
+# Table of Contents
 * [Git Software Management Tools](#git-software-management-tools)
 * [Linux Platform Tools](#linux-platform-tools)
 * [Windows Platform Tools](#windows-platform-tools)
