@@ -2,6 +2,12 @@ Welcome to the mle-core-env wiki!
 
 This wiki provides user and developer documentation for the Magic Lantern development platform environment. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
 
+# Git Software Management Tools
+
+The following scripts are useful for software management.
+* [gstatus]()
+* [pull]()
+
 # Linux Platform Tools
 
 Information on what tools are available for the Linux platform can be found in the following links:
@@ -11,7 +17,7 @@ Information on what tools are available for the Linux platform can be found in t
 
 Information on what tools are available for the Windows platform can be found in the following links:
 * [stagemle.bat Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/stagemle-Scripts#windows-staging) - Stage the Windows platform build environment.
-* [clobber.bat Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/clobber-Script) - Remove the 64-bit installed artifacts from **MLE_ROOT**.
+* [clobber.bat Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/clobber-Windows-Script) - Remove the 64-bit installed artifacts from **MLE_ROOT**.
 
 # Qt Platform Tools
 * TBD
