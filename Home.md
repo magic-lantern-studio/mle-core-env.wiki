@@ -5,12 +5,12 @@ This wiki provides user and developer documentation for the Magic Lantern develo
 # Linux Platform Tools
 
 Information on what tools are available for the Linux platform can be found in the following links:
-* [stagemle.sh Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/stagemle-Scripts) - Stage the Linux platform build environment.
+* [stagemle.sh Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/stagemle-Scripts#linux-staging) - Stage the Linux platform build environment.
 
 # Windows Platform Tools
 
 Information on what tools are available for the Windows platform can be found in the following links:
-* [stagemle.bat Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/stagemle-Scripts) - Stage the Windows platform build environment.
+* [stagemle.bat Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/stagemle-Scripts#windows-staging) - Stage the Windows platform build environment.
 * [clobber.bat Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/clobber-Script) - Remove the 64-bit installed artifacts from **MLE_ROOT**.
 
 # Qt Platform Tools
