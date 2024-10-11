@@ -1,0 +1,1 @@
+**clobber.bat** may be used to remove the 64-bit artifacts that are installed in %MLE_ROOT% during development builds. This script only runs on a Windows platform.
