@@ -2,5 +2,6 @@
 
 This script needs to be executed from the directory where the git repos have been cloned (e.g. GithubMagicLantern).
 
->[1Note]> Tip: use "ssh-add ~/.ssh/id_rsa" to add your SSH key to the ssh-agent so
+>[!Note]
+> Tip: use "ssh-add ~/.ssh/id_rsa" to add your SSH key to the ssh-agent so
 > you don't have to give your passphrase every time "git diff" in invoked.
