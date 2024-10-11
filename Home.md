@@ -4,16 +4,20 @@ This wiki provides user and developer documentation for the Magic Lantern develo
 
 # Linux Platform
 
+Information on what tools are available for the Windows platform can be found in the following links:
+* [stagemle.bat Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/stagemle-Scripts)
 # Windows Platform
 
-# Qt Platform
+Information on what tools are available for the Windows platform can be found in the following links:
+* [stagemle.bat Script](https://github.com/magic-lantern-studio/mle-core-env/wiki/stagemle-Scripts)
 
-TBD
+# Qt Platform
+* TBD
 
 # Docker Information
 
 Information on how Magic Lantern implements a docker build environment can be found in the following links:
-* [Docker Support] https://github.com/magic-lantern-studio/mle-core-env/wiki/Docker-Support
+* [Docker Support](https://github.com/magic-lantern-studio/mle-core-env/wiki/Docker-Support)
 
 # Legacy Information
 
