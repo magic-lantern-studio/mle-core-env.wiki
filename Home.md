@@ -7,13 +7,13 @@ This wiki provides user and developer documentation for the Magic Lantern develo
 * [Linux Platform Tools](#linux-platform-tools)
 * [Windows Platform Tools](#windows-platform-tools)
 * [Qt Platform Tools](#qt-platform-tools)
-* [Docker Informations](#docker-information)
+* [Docker Information](#docker-information)
 
 # Git Software Management Tools
 
 The following scripts are useful for software management.
-* [gstatus](https://github.com/magic-lantern-studio/mle-core-env/wiki/gstatus-Shell-Script)
-* [pull](https://github.com/magic-lantern-studio/mle-core-env/wiki/pull-Shell-Script)
+* [gstatus.sh](https://github.com/magic-lantern-studio/mle-core-env/wiki/gstatus-Shell-Script) - Evaluate git status for all the Magic Lantern git repositories
+* [pull.sh](https://github.com/magic-lantern-studio/mle-core-env/wiki/pull-Shell-Script) - Pull all the Magic Lantern git repositories
 
 # Linux Platform Tools
 
