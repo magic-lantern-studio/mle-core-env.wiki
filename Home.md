@@ -8,6 +8,7 @@ This wiki provides user and developer documentation for the Magic Lantern develo
 * [Windows Platform Tools](#windows-platform-tools)
 * [Qt Platform Tools](#qt-platform-tools)
 * [Docker Information](#docker-information)
+* [Github Actions](#github-actions)
 
 # Git Software Management Tools
 
@@ -34,7 +35,12 @@ Information on what tools are available for the Windows platform can be found in
 Information on how Magic Lantern implements a docker build environment can be found in the following links:
 * [Docker Support](https://github.com/magic-lantern-studio/mle-core-env/wiki/Docker-Support)
 
-# Legacy Information
+# Github Actions
+
+The workflows that build, test and document all of the Magic Lantern repositories are described in the following link:
+* [Github Actions](https://github.com/magic-lantern-studio/mle-core-env/wiki/Github-Actions)
+
+# Legacy Information [Deprecated]
 
 Legacy documentation can still be found on the SourceForge wiki at:
 
