@@ -16,7 +16,7 @@ This page describes the **com.wizzer.mle.codegen** plug-in, which is located in 
 
 The Magic Lantern Codegen plug-in (bundle symbolic name _com.wizzer.mle.codegen_) is an Eclipse plug-in that generates the text files needed to master a Magic Lantern title. It contains three kinds of things:
 
-* **Templates.** The _templates_ folder holds [JET](https://wiki.eclipse.org/EMF/JET) (Java Emitter Templates) files. Each template is compiled into a Java class that has a `generate()` method returning the generated text:
+* **Templates.** The _templates_ folder holds [JET](https://help.eclipse.org/latest/index.jsp?topic=%2Forg.eclipse.emf.doc%2Ftutorials%2Fjet%2Fjet.html) (Java Emitter Templates) files. Each template is compiled into a Java class that has a `generate()` method returning the generated text:
 
   Template | Generated class | Generates
   -- | -- | --
