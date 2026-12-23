@@ -8,6 +8,7 @@ This wiki provides user and developer documentation for the Magic Lantern develo
 * [Windows Platform Tools](#windows-platform-tools)
 * [Qt Platform Tools](#qt-platform-tools)
 * [Docker Information](#docker-information)
+* [Eclipse Plug-ins](#eclipse-plug-ins)
 * [Github Actions](#github-actions)
 
 # Git Software Management Tools
@@ -34,6 +35,11 @@ Information on what tools are available for the Windows platform can be found in
 
 Information on how Magic Lantern implements a docker build environment can be found in the following links:
 * [Docker Support](https://github.com/magic-lantern-studio/mle-core-env/wiki/Docker-Support)
+
+# Eclipse Plug-ins
+
+Information on the Eclipse plug-ins that are part of the development environment can be found in the following links:
+* [com.wizzer.mle.codegen Plugin](https://github.com/magic-lantern-studio/mle-core-env/wiki/com.wizzer.mle.codegen-Plugin) - Code generation templates and Ant tasks used to master Magic Lantern titles.
 
 # Github Actions
 
